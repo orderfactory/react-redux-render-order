@@ -14,7 +14,7 @@ This project illustrates:
 
 ## Prerequisites
 
-- **Node.js** 22.13+ or 24+
+- **Node.js** 22.18+ or 24+
 - **npm**
 
 ## Installation
