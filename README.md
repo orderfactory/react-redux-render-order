@@ -65,7 +65,7 @@ npm run test:e2e
 Or run it in Docker without installing a browser (from PowerShell or a POSIX shell; the extra volume keeps the container's `node_modules` separate from yours, and the image tag must match the installed `@playwright/test` version):
 
 ```bash
-docker run --rm --ipc=host -v "${PWD}:/work" -v /work/node_modules -w /work mcr.microsoft.com/playwright:v1.64.1-noble bash -c "npm ci && npm run test:e2e"
+docker run --rm --ipc=host -v "${PWD}:/work" -v /work/node_modules -w /work mcr.microsoft.com/playwright:v1.66.1-noble bash -c "npm ci && npm run test:e2e"
 ```
 
 ## File Structure
